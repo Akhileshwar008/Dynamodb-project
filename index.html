@@ -1,1 +1,80 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudCore Analytics | Next-Gen Cloud Metrics</title>
+    <style>
+        :root {
+            --primary: #232f3e;
+            --accent: #ff9900;
+            --text: #1f2937;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans
+serif; }
+        body { background-color: var(--bg); color: var(--text); display: flex; flex-direction: 
+column; min-height: 100vh; }
+        header { background-color: var(--primary); color: white; padding: 1.5rem 2rem; display: 
+flex; justify-content: space-between; align-items: center; border-bottom: 4px solid var(-
+accent); }
+        .logo { font-size: 1.5rem; font-weight: bold; }
+        .logo span { color: var(--accent); }
+        .status-badge { background-color: #10b981; color: white; padding: 0.25rem 0.75rem; 
+border-radius: 9999px; font-size: 0.85rem; font-weight: 600; }
+        .hero { max-width: 1200px; margin: 4rem auto; padding: 0 2rem; text-align: center; 
+flex-grow: 1; }
+        .hero h1 { font-size: 3rem; color: var(--primary); margin-bottom: 1rem; font-weight: 
+800; }
+        .hero p { font-size: 1.25rem; color: #4b5563; max-width: 600px; margin: 0 auto 2rem 
+auto; }
+        .demo-container { max-width: 1000px; margin: 0 auto; background: var(--card-bg); 
+border-radius: 12px; box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1); padding: 2rem; border: 1px 
+solid #e5e7eb; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+gap: 1.5rem; margin-bottom: 2rem; }
+        .card { background: #f1f5f9; padding: 1.5rem; border-radius: 8px; text-align: left; 
+border-top: 4px solid var(--primary); }
+        .card h3 { font-size: 0.85rem; text-transform: uppercase; color: #64748b; margin-bottom: 0.5rem; }
+        .card .value { font-size: 1.7rem; font-weight: 700; color: var(--primary); }
+        .chart-mock { width: 100%; height: 180px; background: #1e293b; border-radius: 8px; 
+display: flex; align-items: flex-end; justify-content: space-around; padding: 1rem; }
+        .bar { width: 12%; background: var(--accent); border-radius: 4px 4px 0 0; animation: 
+grow 1s ease-out; }
+        @keyframes grow { from { height: 0; } }
+        footer { text-align: center; padding: 2rem 1rem; color: #64748b; font-size: 0.9rem; 
+background: white; border-top: 1px solid #e5e7eb; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">☁️ CloudCore <span>Analytics</span></div>
+        <div class="status-badge">● Live on S3</div>
+    </header>
+    <main class="hero">
+        <h1>S3 Deployment Live!</h1>
+        <p>This lightning-fast dashboard is running completely serverless, served straight out 
+of an Amazon S3 storage bucket.</p>
+        <div class="demo-container">
+            <div class="grid">
+             <div class="card"><h3>Storage Infrastructure</h3><div class="value">S3 
+Standard</div></div>
+                <div class="card"><h3>Availability Map</h3><div class="value">99.99%</div></
+div>
+                <div class="card"><h3>Delivery Latency</h3><div class="value">Sub-ms</div></
+div>
+                <div class="card"><h3>Monthly Cost</h3><div class="value">$0.00*</div></div>
+            </div>
+            <div class="chart-mock">
+                <div class="bar" style="height: 45%;"></div>
+                <div class="bar" style="height: 70%;"></div>
+                <div class="bar" style="height: 55%;"></div>
+                <div class="bar" style="height: 90%;"></div>
+                <div class="bar" style="height: 80%;"></div>
+            </div>
+        </div>
+    </main>
+    <footer><p>&copy; 2026 CloudCore Systems. Serverless Portfolio Engine.</p></footer>
+</body>
+</html>    
